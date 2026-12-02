@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "kind": "terminal geometry and event proof; browser replay unavailable",
+  "rendererSha256": "3f64fa31680607d30eae4dd13081a728bc88555f7ab5efdc77e5cf23c1d1b1fd",
+  "bosses": 6,
+  "dungeons": 6,
+  "enemyArchetypes": 20,
+  "landmarks": 65,
+  "biomeChunks": 4,
+  "caveTemplates": 4,
+  "checks": [
+    "all vertex positions finite",
+    "all static batches merge",
+    "all dungeon layouts build",
+    "all cave doors build",
+    "screen shake off/on respected",
+    "memory cinematic scheduled"
+  ],
+  "meshes": 2085,
+  "vertices": 3665950
+}

@@ -1,0 +1,82 @@
+{
+  "manualCheckpoint": {
+    "x": -217.26,
+    "y": 5.87,
+    "z": 268.03,
+    "time": 15.325457142859218,
+    "weather": "cloudy",
+    "discoveries": [
+      "warmwick",
+      "region:hearth",
+      "homeway"
+    ]
+  },
+  "continued": {
+    "version": "0.1.0-sol-6-1",
+    "started": true,
+    "player": {
+      "x": -217.26,
+      "y": 5.87,
+      "z": 268.03,
+      "hp": 100,
+      "stamina": 100,
+      "action": "idle"
+    },
+    "location": "world",
+    "phase": 0,
+    "weather": "cloudy",
+    "time": 15.39453095238306,
+    "tone": "fire",
+    "abilities": [
+      "resonance"
+    ],
+    "discoveries": [
+      "warmwick",
+      "region:hearth",
+      "homeway"
+    ],
+    "completed": [],
+    "interact": null,
+    "fps": 1,
+    "audio": "running",
+    "error": null
+  },
+  "pausedInput": {
+    "before": {
+      "x": -217.26,
+      "z": 267.2,
+      "time": 15.06113809524008
+    },
+    "after": {
+      "x": -217.26,
+      "z": 267.2,
+      "time": 15.06113809524008
+    }
+  },
+  "settings": {
+    "selected": "low",
+    "cameraShake": false,
+    "reloadAXConfirmed": true
+  },
+  "notes": [
+    "Pause held world time and position across W input",
+    "High changed to Low and camera shake disabled through actual Settings; both values retained after reload",
+    "Manual Save journey1, reload, Continue restored position,weather and discoveries; initial telemetry was stale until fresh frame",
+    "W input registered a0.83m z delta over2s; sustained responsiveness/camera-relative direction not yet verified",
+    "Unexpected movement from initial(-250,260)to(-217.26,267.2) occurred before deliberate movement test; concurrent input or spawn collision cause unconfirmed",
+    "FPS samples vary between1 while paused/idle and42 on fresh Low Continue frame; no sustained performance claim",
+    "document.hasFocus is unavailable in read-only DOM facade; diagnostic-only tool error",
+    "codex-settings-persisted.jpg retained previous title frame; settings persistence is proven by fresh AX values,not that image"
+  ],
+  "saveLoadVerified": true,
+  "pending": [
+    "Vesper dialogue",
+    "journal discovery",
+    "atlas interactions",
+    "camera orbit",
+    "house collision replay",
+    "additional save slots",
+    "A-D,I,J browser scenarios",
+    "High/Ultra visual/performance review"
+  ]
+}

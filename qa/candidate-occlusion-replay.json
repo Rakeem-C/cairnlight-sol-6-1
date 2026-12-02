@@ -1,0 +1,21 @@
+{
+  "label": "occlusion-replay",
+  "identity": "67fe2bc40ec15b12b2ac4969a12e4c8d691509b23648cb3997052484c0f44a19",
+  "capturedAt": "2026-12-02T20:05:29.422Z",
+  "sources": {
+    "src/audio.js": "f561c939e1ed66af17f9d83ad0ed6bb4bc2b0f98dcc4d3a7cd89d2ed25d72b6d",
+    "src/content.js": "d900bfc7bacdfe02b450a93e5e574f815f58f992c690051bc74b4513bdf69361",
+    "src/input.js": "dfcd5019b305068dde762ee292d611a4ca9ac4d8bc04d0d0e91cf04cd75ab612",
+    "src/main.js": "344be9006ab2fe26f39d41aa226b780f8b4231f46dea6ee6783d297e3b0dfc3e",
+    "src/renderer.js": "f0c1d292ef36f9a09d660f44f9d392e24a2d760f2e512b649b8488b8d119f12e",
+    "src/save.js": "99298174d00c728a950b73f7daf0cc0b24be7bb543607a62e09e217f3979d9b6",
+    "src/simulation.js": "37295fc2bc96fcd8f9183275d4d0bdeec4282d5b3ea95dde5b5d5c8a68eae12f",
+    "src/style.css": "c58e6788d6d05ec2ed8c09bd586ce057a052f3f15de644c7248a677e35fa2c2f",
+    "src/timing.js": "3887dc30c99f35f9db8cf6a6f2c708c74772a1eb1b6ff8f4d543aefdc21bc57d",
+    "src/ui.js": "f0f505deb0ef7c00b321ea50874a2cff39687c8b58a2262960da1f59ce8fcd96",
+    "src/world-events.js": "0807ec9d234cfedb16992f25bb3a3e189194117d05a6b2d66f4e87ef7195bbc1",
+    "index.html": "f845c6bcee4b31363503c601790e858c88e372a705491e92b0821c0d76a1ea40",
+    "package.json": "9fc96cc9f1e1d328653f09fef031b484d288cdc93712c28a6873788b4462b1f9",
+    "package-lock.json": "f14954145bdf17e9ee6d141dc22401310bff06c95559f95e1e3e6d27936e196c"
+  }
+}

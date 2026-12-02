@@ -1,0 +1,25 @@
+{
+  "label": "integrated-release",
+  "identity": "fa8fc7a8e3c20194e3bcfb44ba24fc1e36dfafc779a9540826943ccb967accc5",
+  "capturedAt": "2026-12-02T20:45:13.768Z",
+  "sources": {
+    "src/audio.js": "f561c939e1ed66af17f9d83ad0ed6bb4bc2b0f98dcc4d3a7cd89d2ed25d72b6d",
+    "src/camera-orbit.js": "aabfd488b08def59238faaa1907015c071a19a20cc74f076a0178a4e49dc8a2a",
+    "src/content.js": "25b46e26c33a65a79978e1327db37ba0adb037f3def6338fd9a626afdaee4b2a",
+    "src/equipment-models.js": "787dcd86f082c46bc24bdff8815cc385097662df66a1451d15254c78ed711099",
+    "src/input.js": "19c95c7c9b596d83b852c19820c0e1de587b3c2883a9e187fe2a45287b429e13",
+    "src/main.js": "db8878a09e636b96a426ab9449db13d594c4dd70d9fc11dab52a994758cb9366",
+    "src/region-consequences.js": "7720aa16b05b7ee081513e431e5e278a0db24fe6411e4943c7cd8e427b624425",
+    "src/renderer.js": "760450f08be4bfb6864525741e864bc6c513af512bf8c1dffac0e83e4b9ac6db",
+    "src/save.js": "99298174d00c728a950b73f7daf0cc0b24be7bb543607a62e09e217f3979d9b6",
+    "src/simulation.js": "15081e09a27fbc58847451a4d232797f4764ca562a6cc2a647013e8ed463abf5",
+    "src/style.css": "57d3cbba9909726c7a5ffdb55d22b642598a41c5f0266902119946deabd046c2",
+    "src/terrain-detail.js": "b47234d359ffe8ca35496d99fae486188a15b7a66069de6254ea4c1771c7bfc7",
+    "src/timing.js": "3887dc30c99f35f9db8cf6a6f2c708c74772a1eb1b6ff8f4d543aefdc21bc57d",
+    "src/ui.js": "4e7654f606fbddb0b4d45f3a78b19b2687cbd9ad0c164a1efab37337a81daa6a",
+    "src/world-events.js": "781efba168af650425e63d5000ecd40fcd3e0182b7abdeb09d196696f8d9dfa1",
+    "index.html": "f845c6bcee4b31363503c601790e858c88e372a705491e92b0821c0d76a1ea40",
+    "package.json": "e8868ed0b46a86b31760b44e1bf298f225e813038ceb03ad065dc2e49d58dee6",
+    "package-lock.json": "f14954145bdf17e9ee6d141dc22401310bff06c95559f95e1e3e6d27936e196c"
+  }
+}
